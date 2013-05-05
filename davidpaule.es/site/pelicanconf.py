@@ -13,8 +13,26 @@ TAG_SAVE_AS = '{slug}.html'
 CATEGORY_URL = '{slug}.html'
 CATEGORY_SAVE_AS = '{slug}.html'
 
+PLUGIN_PATH = os.path.join(PROJECT_PATH, 'pelican-plugins')
+PLUGINS = ['sitemap', 'gzip_cache']
+
+SITEMAP = {
+    'format': 'xml',
+    'priorities': {
+        'articles': 0.5,
+        'indexes': 0.5,
+        'pages': 0.5
+    },
+    'changefreqs': {
+        'articles': 'monthly',
+        'indexes': 'daily',
+        'pages': 'monthly'
+    }
+}
+
 SITENAME = u'David Paule'
-SITEURL = './'
+SITEURL = 'http://davidpaule.es'
+RELATIVE_URL = False
 THEME = os.path.join(PROJECT_PATH, 'davidpaule-theme')
 TIMEZONE = 'Europe/Paris'
 EMAIL = 'jdavipaule@gmail.com'
