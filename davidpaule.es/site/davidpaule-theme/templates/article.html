@@ -12,8 +12,9 @@
      <div class="navigation">
         <ol class="nav">
           <li class="current"><a href="{{ SITEURL }}">Blog</a> </li>
-          <li><a href="{{ SITEURL }}/archives.html">Archive</a></li>
+          <li><a href="{{ SITEURL }}/archives.html">Archivo</a></li>
           <li><a href="{{ SITEURL }}/tags.html">Tags</a> </li>
+          <li><a href="{{ SITEURL }}/categories.html">Categorias</a> </li> 
           <!-- <li><a href="{{ SITEURL }}/{{ FEED_RSS }}">RSS</a> </li> -->
         </ol>
       </div>
@@ -21,7 +22,7 @@
 {% block content %}
 <section id="content" class="body">
   <header class="post">
-    <h1 class="entry-title">
+    <h1 class="archive-entry-title">
       {{ article.title }}
     </h1>
   </header>

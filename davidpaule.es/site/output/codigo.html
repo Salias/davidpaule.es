@@ -1,21 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-                <title>David Paule <small>thats</small></title>
+                <title>David Paule</title>
         <!-- Fonts -->
         <link href='http://fonts.googleapis.com/css?family=Inconsolata' rel='stylesheet' type='text/css'>
         <link href='http://fonts.googleapis.com/css?family=The+Girl+Next+Door' rel='stylesheet' type='text/css'>
         <link href='http://fonts.googleapis.com/css?family=Marcellus' rel='stylesheet' type='text/css'>
         
         <!-- CSS -->
-        <link rel="stylesheet" href="./theme/css/main.css" type="text/css" />
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css" />
-        <link rel="stylesheet" href="./theme/css/font-awesome.css" type="text/css" />
+        <link rel="stylesheet" href="/theme/css/main.css" type="text/css" />
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css" />
+        <link rel="stylesheet" href="/theme/css/font-awesome.css" type="text/css" />
         <meta charset="utf-8" />
                       
         
         <!-- Javascript-->
-        <script src="./theme/js/invisible-menu-scroll.js"></script>
+        <script src="/theme/js/invisible-menu-scroll.js"></script>
         <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.8/jquery.min.js"></script>
         <script type="text/javascript"> 
           $(function() {
@@ -27,13 +27,14 @@
 <body id="index" class="home">
          <div class="navigation">
         <ol class="nav">
-          <li><a href=".">Blog</a> </li>
-          <li><a href="./archives.html">Archive</a></li>
-          <li class="current"><a href="./tags.html">Tags</a> </li>
+          <li class="current"><a href=".">Blog</a> </li>
+          <li><a href="./archives.html">Archivo</a></li>
+          <li><a href="./tags.html">Tags</a> </li>
+          <li><a href="./categories.html">Categorias</a> </li>          
           <!-- <li><a href="./">RSS</a> </li> -->
         </ol>
       </div>
-        <header id="banner" class="body">
+           <header id="banner" class="body">
                 <div class="banner">
                     <div class="brand">
                         <a href=".">
@@ -62,23 +63,30 @@
             <article class="archive">
                 <header> 
                     <h1 class="archive-entry-title">
-                        <a href="./post-de-prueba.html" rel="bookmark" title="Permalink to Post de prueba">Post de prueba</a>
+                        <a href="./jquery-elementos-visibles-totalmente-en-la-ventana.html" rel="bookmark" title="Permalink to Jquery - Elementos visibles totalmente en la ventana">Jquery - Elementos visibles totalmente en la ventana</a>
                     </h1> 
                 </header>
                 <footer class="post-info">
                     <abbr>
-                      dom 07 abril 2013 
-                                               By <a class="url fn" href="./author/jorge-david-gonzalez-paule.html">Jorge David González Paule</a>
+                      dom 05 mayo 2013 
+                                               By <a class="url fn" href="./david-paule.html">David Paule</a>
                         
                     </abbr>
-                    <div class="entry-summary"> <p>Mi primer post de prueba</p>
-<div class="highlight"><pre><span class="kt">int</span> <span class="nf">main</span><span class="p">()</span> <span class="p">{</span>
-     <span class="n">printf</span><span class="p">(</span><span class="s">&quot;Hola&quot;</span><span class="p">);</span>
-     <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
-<span class="p">}</span>
-</pre></div>
+                    <div class="entry-summary"> <p>¿Necesitas controlar que un elemento de la página se ha mostrado al usuario completamente?
+Jquery-fully-in-viewport es una función Jquery que añade esta funcionalidad mediante un nuevo
+selector CSS.</p>
+<ul class="simple">
+<li><a class="reference external" href="https://github.com/Salias/jquery-fully-in-viewport">jquery-fully-in-viewport.js</a></li>
+</ul>
+<div class="highlight"><pre><span class="p">(</span><span class="kd">function</span><span class="p">(</span><span class="nx">$</span><span class="p">)</span> <span class="p">{</span>
 
-                    <a href="./post-de-prueba.html">read more</a></div>
+    <span class="nx">$</span><span class="p">.</span><span class="nx">fullyinviewport</span> <span class="o">=</span> <span class="kd">function</span><span class="p">(</span><span class="nx">element</span><span class="p">,</span> <span class="nx">settings</span><span class="p">)</span> <span class="p">{</span>
+
+        <span class="c1">// Obtenemos los límites de la ventana $(window)</span>
+
+        <span class="kd">var</span> <span class="nx">left</span> <span class="o">=</span> <span class="nx">$</span><span class="p">(</span><span class="nb">window</span><span class="p">).</span><span class="nx">scrollLeft</span><span class="p">(),</span>
+        <span class="nx">right</span> <span class="o">=</span> <span class="nx">$</span><span class="p">(</span><span class="nb">window</span><span class="p">).</span><span class="nx">scrollLeft</span><span class="p">()</span> <span class="o">+</span> <span class="nx">$</span><span class="p">(</span><span class="nb">window ...</span></pre></div>
+                    <a href="./jquery-elementos-visibles-totalmente-en-la-ventana.html">Seguir leyendo...</a></div>
                 </footer><!-- /.post-info -->
                 <!-- /.entry-content -->
             </article>
