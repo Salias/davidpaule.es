@@ -62,7 +62,7 @@ al usuario. Para ello introducimos la imagen en nuestro documento y le añadimos
 
 .. code-block:: html
 	
-	<img id="imagen" src="path-a-imagen.jpeg">
+	<img id="imagen" src="/path/a/imagen.jpeg">
 
 
 Ahora, sólo tendremos que acceder nuestra imagen en nuestro javascript mediante:
