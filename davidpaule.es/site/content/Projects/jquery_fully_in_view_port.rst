@@ -8,8 +8,6 @@
 Jquery-fully-in-viewport es una función Jquery que añade esta funcionalidad mediante un nuevo
 selector CSS.
 
-* `jquery-fully-in-viewport.js <https://github.com/Salias/jquery-fully-in-viewport>`_
-
 .. code-block:: javascript
 
    (function($) {
@@ -72,4 +70,8 @@ Ahora, sólo tendremos que acceder nuestra imagen en nuestro javascript mediante
 .. code-block:: javascript
 	
 	$("#imagen:fully-in-viewport")
+   
+   
+* `Descárgalo <http://raw.github.com/Salias/jquery-fully-in-viewport/master/jquery-fully-in-viewport.js>`_
+* `Versión Minificada <http://raw.github.com/Salias/jquery-fully-in-viewport/master/jquery-fully-in-viewport.min.js>`_
       
