@@ -1,6 +1,6 @@
 :title: Jquery - Elementos visibles totalmente en la ventana
 :tags: jquery, javascript
-:category: Código
+:category: Proyectos
 :date: 2013-05-05 18:00
 :author: David Paule
 
