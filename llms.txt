@@ -1,0 +1,40 @@
+# David Paule, PhD (Jorge David Gonzalez Paule)
+
+> Personal website of David Paule, PhD — Data Scientist / Engineer based in Barcelona, Spain (originally from Tenerife, Spain). PhD in Computing Science (Information Retrieval Group, University of Glasgow).
+
+## Main Pages
+
+- [About Me](https://davidpaule.es/): Biography, background, and contact links.
+- [Research](https://davidpaule.es/research.html): PhD thesis summary on fine-grained geolocation of non-geotagged social media posts (~1 km average error) and real-world traffic incident detection.
+- [Publications](https://davidpaule.es/publications.html): Peer-reviewed papers in CIKM, ICTIR, Information Processing & Management, Springer, Built Environment, and Open Geospatial Data, Software and Standards.
+- [Code](https://davidpaule.es/code.html): Open-source repositories on GitHub.
+- [Talks](https://davidpaule.es/talks.html): Academic presentations and PhD defence slides.
+- [CV (PDF)](https://davidpaule.es/static/docs/cv.pdf): Curriculum Vitae.
+
+## PhD Thesis & Key Publications
+
+- [PhD Thesis (PDF)](http://theses.gla.ac.uk/41007/1/2019GonzalezPaulePhD.pdf): Inferring fine-grained geolocation of non-geotagged social media posts (University of Glasgow, supervised by Prof. Iadh Ounis, Dr Craig MacDonald, and Dr Yashar Moshfeghi).
+- [Learning to Geolocalise Tweets at a Fine-Grained Level](https://davidpaule.es/static/publications/cikm2018-author.pdf): CIKM 2018 (DOI: 10.1145/3269206.3269291) — [Poster](https://davidpaule.es/static/publications/cikm2018_poster.pdf).
+- [On Fine-Grained Geolocalisation of Tweets and Real-Time Traffic Incident Detection](https://davidpaule.es/static/publications/ipm-journal-preprint.pdf): Information Processing & Management (2018).
+- [On Fine-Grained Geolocalisation of Tweets](https://davidpaule.es/static/publications/ictir2017.pdf): ICTIR 2017 (DOI: 10.1145/3121050.3121104) — [Poster](https://davidpaule.es/static/publications/ictir2017_poster.pdf).
+- [Beyond geotagged tweets: exploring the geolocalisation of tweets for transportation applications](https://www.springerprofessional.de/en/beyond-geotagged-tweets-exploring-the-geolocalisation-of-tweets-/15984974): Transportation Analytics in the Era of Big Data, Springer (2018), Chapter 1.
+- [Sensing spatiotemporal patterns in urban areas](http://ubdc.ac.uk/media/1432/thakuriahbepreprint2.pdf): Built Environment 42(3), 415-429 (2016).
+- [Spatial analysis of users-generated ratings of yelp venues](https://link.springer.com/article/10.1186/s40965-017-0020-9): Open Geospatial Data, Software and Standards (2017).
+
+## Open Source Code
+
+- [POI-Retriever](https://github.com/Salias/POI-Retriever): Python script for collecting Point Of Interest (POI) data.
+- [Twitter-Text-Classifier](https://github.com/Salias/twitter-text-classifier): Text classification of Twitter posts.
+
+## Talks
+
+- [Introduction to Text Mining and Topic Modelling](https://www.slideshare.net/xsaliasx/introduction-to-text-mining-and-topic-modelling): Urban Big Data Centre, University of Glasgow.
+- [Inferring the Geolocation of Tweets at a Fine-Grained Level](https://www.slideshare.net/xsaliasx/david-paules-phd-thesis-defence): PhD thesis defence slides (November 2018, University of Glasgow).
+
+## Profiles & Contact
+
+- Email: davidpaule@acm.org
+- [GitHub](https://github.com/Salias)
+- [LinkedIn](https://www.linkedin.com/in/davidpaule/)
+- [Google Scholar](https://scholar.google.co.uk/citations?user=p5Lr9ZEAAAAJ&hl=en)
+- [Twitter / X](https://www.twitter.com/salias)
